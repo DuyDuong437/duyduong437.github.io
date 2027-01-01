@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta
+      name="description"
+      content="Privacy information for Data Tool Kit, a local application that connects to Google services when authorized by its user."
+    />
+    <title>Privacy Policy — Data Tool Kit</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="policy-page">
+    <header class="site-header wrap">
+      <a class="brand" href="/" aria-label="Data Tool Kit home"
+        ><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>DATA TOOL KIT</span></a
+      >
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/#workspaces">Workspaces</a><a href="/#how-it-works">How it works</a
+        ><a class="privacy-link active" href="privacy.html">Privacy Policy <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="policy-main wrap">
+      <div class="policy-kicker"><a href="/">← Data Tool Kit</a><span>PRIVACY / 01</span></div>
+      <header class="policy-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Last updated January 1, 2027</p>
+        <h1>Privacy<br /><em>Policy.</em></h1>
+        <p class="policy-lede">
+          This policy describes how Data Tool Kit handles information when an authorized user connects Google
+          services or works with local files.
+        </p>
+        <p class="policy-owner">
+          Application: <strong>Data Tool Kit</strong><br />Developer: <strong>Duy Duong</strong><br />Support:
+          <a href="https://github.com/DuyDuong437" rel="noopener noreferrer">github.com/DuyDuong437</a>
+        </p>
+      </header>
+      <div class="policy-layout">
+        <aside class="policy-index">
+          <span>IN THIS POLICY</span><a href="#overview">At a glance</a><a href="#data">Data accessed</a
+          ><a href="#use">How data is used</a><a href="#storage">Storage &amp; retention</a
+          ><a href="#sharing">Sharing</a><a href="#choices">Your controls</a
+          ><a href="#limited-use">Google Limited Use</a><a href="#contact">Contact</a>
+        </aside>
+        <article class="policy-content">
+          <section class="policy-summary" id="overview">
+            <span class="summary-mark">i</span>
+            <div>
+              <h2>At a glance</h2>
+              <p>
+                Data Tool Kit is a local application. Google access is initiated by the user through Google’s
+                authorization flow. Google tokens, settings, logs, DuckDB data, and exports can persist on the
+                computer where the app runs. Some actions read from or write to Google services, and a Google Sheet
+                created by the app may be configured for anyone with its link to edit.
+              </p>
+            </div>
+          </section>
+
+          <section id="data">
+            <span class="policy-number">01 / ACCESS</span>
+            <h2>Data the app may access</h2>
+            <p>
+              Access depends on the workspace, the account you authorize, and the Google permissions shown during
+              sign-in. The app does not need every category for every task.
+            </p>
+            <ul>
+              <li>
+                <strong>Google Analytics 4:</strong> analytics property and reporting data needed to run reports.
+                The configured GA4 access is read-only.
+              </li>
+              <li>
+                <strong>Google Search Console:</strong> site and search performance information needed for reports.
+                The configured Search Console access is read-only.
+              </li>
+              <li>
+                <strong>Google Sheets and Drive:</strong> spreadsheet content you select, and spreadsheet content
+                the app creates or exports. The app can read and write Sheets, and uses the
+                <code>drive.file</code> permission for files it creates.
+              </li>
+              <li>
+                <strong>Google Ads keyword research:</strong> Google’s Ads authorization covers campaign
+                management. Data Tool Kit’s Keyword Planner features use it to read account details and retrieve
+                ideas and search volumes. Requests include keywords from the selected column, seed terms, public
+                page URLs, location and language settings, and request parameters needed to retrieve keyword ideas
+                or historical metrics. Keyword research requires the relevant Google Ads API access and may depend
+                on Google’s API approval and access level.
+              </li>
+              <li>
+                <strong>Local work data:</strong> workspace settings, query inputs, database files, logs, and
+                exports created while using features such as SQL Workbench.
+              </li>
+            </ul>
+            <p>
+              Google’s own authorization screen is the source of the exact permissions requested for a particular
+              installation. You can decline a request or stop using a feature that needs it.
+            </p>
+          </section>
+
+          <section id="use">
+            <span class="policy-number">02 / PURPOSE</span>
+            <h2>How information is used</h2>
+            <p>
+              Data Tool Kit reads your selected Analytics and Search Console properties to prepare reports and
+              monitor rankings. It uses spreadsheet permissions to read lists and write reports or keyword metrics.
+              SQL Workbench runs queries against local data.
+            </p>
+            <p>
+              For keyword research, the local app sends the keywords or public URLs and targeting settings you
+              choose to Google Ads. It matches the results to your list or prepares a new report. Keep secrets and
+              personal details out of free-text fields.
+            </p>
+          </section>
+
+          <section id="storage">
+            <span class="policy-number">03 / STORAGE &amp; RETENTION</span>
+            <h2>Where information stays</h2>
+            <p>
+              Data Tool Kit keeps sign-in tokens on the computer running the app so you can reconnect without
+              signing in each time. Settings, logs, local databases and exports can remain until you delete them.
+              Protect these files using device access controls and disk encryption. Keep token files out of shared
+              folders and public repositories.
+            </p>
+            <p>
+              The app uses HTTPS for Google API requests. The local server keeps up to five keyword previews in
+              memory, including uploaded source data. Previews expire after 30 minutes and are cleared on a later
+              preview or save request or when the server stops.
+            </p>
+            <p>
+              Google Sheets files remain in Google Drive under the account’s sharing and retention settings.
+              Removing a local file does not remove a copy in Drive.
+            </p>
+          </section>
+
+          <section id="sharing">
+            <span class="policy-number">04 / SHARING</span>
+            <h2>When information is shared</h2>
+            <p>
+              The app sends requests to Google APIs needed for a feature, under the Google account and permissions
+              you authorize. Reports or spreadsheet data are written to Google only when you choose an action that
+              does so. Data stored locally can also be exposed through access to the device, its backups, or its
+              files.
+            </p>
+            <p>
+              <strong>Google Sheets access needs attention.</strong> The app’s Create Sheet workflow can default to
+              sharing a newly created spreadsheet with anyone who has the link and granting edit access. Review the
+              sharing setting before distributing the link, and change it in Google Sheets if that access is not
+              appropriate. Existing spreadsheets keep their current permissions. Using the app does not by itself
+              make an existing sheet private or change its sharing settings.
+            </p>
+            <p>
+              If you connect a Model Context Protocol (MCP) client, the client receives the results of the tools it
+              calls. Depending on your setup, it may send them to its own service provider. Review that client’s
+              data settings before connecting it.
+            </p>
+            <p>
+              This public website uses no analytics scripts or advertising cookies. GitHub Pages
+              <a
+                href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection"
+                >logs visitor IP addresses for security</a
+              >. Visiting this site does not connect your Google account.
+            </p>
+          </section>
+
+          <section id="choices">
+            <span class="policy-number">05 / YOUR CONTROLS</span>
+            <h2>Manage access and remove data</h2>
+            <ul>
+              <li>
+                <strong>Stop Google access:</strong> revoke Data Tool Kit’s access from your Google Account’s
+                third-party connections page. Revocation prevents future authorized access. It does not erase files
+                or data already saved in Google Sheets or on your computer.
+              </li>
+              <li>
+                <strong>Remove local data:</strong> close the app and delete the relevant local token/cache,
+                settings, logs, DuckDB database, and export files using the locations for your installation. Check
+                backups or synced folders separately if you want those copies removed.
+              </li>
+              <li>
+                <strong>Remove Google data:</strong> delete app-created spreadsheets or rows in Google Sheets if
+                you no longer want them. Review and adjust the sharing permissions for any sheet that was shared.
+              </li>
+              <li>
+                <strong>Limit future access:</strong> grant only the permissions needed for your task, use a Google
+                account you are authorized to use, and avoid entering unnecessary data.
+              </li>
+            </ul>
+            <p>
+              Revoking access and deleting local or Google data are separate actions. Removing one copy does not
+              automatically remove other copies.
+            </p>
+            <p class="policy-external">
+              <a href="https://myaccount.google.com/connections" rel="noopener noreferrer"
+                >Review third-party access in your Google Account ↗</a
+              >
+            </p>
+          </section>
+
+          <section id="limited-use">
+            <span class="policy-number">06 / GOOGLE API SERVICES</span>
+            <h2>Google API Services User Data Policy</h2>
+            <p>
+              Data Tool Kit’s use and transfer of information received from Google APIs follows the
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer"
+                >Google API Services User Data Policy</a
+              >, including its Limited Use requirements. Google API data is used only to provide or improve the
+              user-facing features described in this policy, as permitted by Google’s policy and the user’s
+              authorization. Data Tool Kit does not sell Google user data, use it to target advertising or train
+              general-purpose AI models, or provide it to data brokers.
+            </p>
+            <p>Changes to this policy will appear on this page with an updated date.</p>
+          </section>
+
+          <section id="contact">
+            <span class="policy-number">07 / CONTACT</span>
+            <h2>Questions or requests</h2>
+            <p>
+              For questions about this policy, support, or a privacy request, contact the developer through
+              <a href="https://github.com/DuyDuong437" rel="noopener noreferrer">Duy Duong’s GitHub profile</a>. Do
+              not post OAuth tokens, private spreadsheet links, or other sensitive account information in a public
+              issue.
+            </p>
+          </section>
+          <div class="policy-end">
+            <span>DATA TOOL KIT</span><span>PRIVACY POLICY</span><a href="/">Back to home ↑</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-bottom"><span>© 2027 Duy Duong</span><a href="/">Data Tool Kit home</a></div>
+    </footer>
+  </body>
+</html>
